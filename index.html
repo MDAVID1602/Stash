@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stash – know what you can spend today</title>
+<meta name="description" content="Stash is a calm money app that tells you what’s safe to spend today and helps you reach your savings goal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1ee;--card:#fbfcfb;--ink:#17211c;--mute:#5d6b63;--line:#d9dfda;--pine:#1f4d3a;--mint:#bfe3cc;--onpine:#f2faf5;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101613;--card:#18211c;--ink:#e8f0ea;--mute:#98a89e;--line:#27342c;--pine:#7fcf9f;--mint:#264a37;--onpine:#0d1a12;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101613;--card:#18211c;--ink:#e8f0ea;--mute:#98a89e;--line:#27342c;--pine:#7fcf9f;--mint:#264a37;--onpine:#0d1a12;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+h1,h2,h3,.logo,.big{font-family:"Bricolage Grotesque",Figtree,system-ui,sans-serif;margin:0}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-size:24px;font-weight:800;color:var(--pine)}
+.btn{display:inline-block;font:600 16px Figtree,sans-serif;text-decoration:none;background:var(--pine);color:var(--onpine);padding:14px 24px;border-radius:14px}
+.btn.ghost{background:transparent;color:var(--pine);border:1px solid var(--line)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--pine);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:44px 0 70px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.02;font-weight:800;letter-spacing:-1.5px}
+.hero p{font-size:19px;color:var(--mute);max-width:30em;margin:18px 0 26px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.phone{background:var(--pine);color:var(--onpine);border-radius:28px;padding:28px 24px;max-width:340px;justify-self:center;width:100%;transform:rotate(2deg)}
+.phone small{opacity:.85;font-size:14px}
+.big{font-size:84px;font-weight:800;line-height:1;letter-spacing:-3px;margin:6px 0}
+.bar{height:10px;background:rgba(255,255,255,.22);border-radius:9px;overflow:hidden;margin-top:18px}
+.bar i{display:block;height:100%;width:62%;background:var(--onpine);border-radius:9px}
+.phone .rows{margin-top:22px;border-top:1px solid rgba(255,255,255,.2);padding-top:14px;font-size:15px}
+.phone .rows div{display:flex;justify-content:space-between;padding:4px 0}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4vw,38px);line-height:1.1;font-weight:700;letter-spacing:-.8px;margin-bottom:28px;max-width:16em}
+.feat{display:grid;grid-template-columns:repeat(2,1fr);gap:30px 44px}
+.feat h3{font-size:20px;font-weight:700;margin-bottom:4px}
+.feat p,.steps p{margin:0;color:var(--mute)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:s}
+.steps div{counter-increment:s}
+.steps div::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--mint);color:var(--pine);font:800 18px "Bricolage Grotesque",sans-serif;margin-bottom:12px}
+.steps h3{font-size:19px;margin-bottom:4px}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{font-weight:600;cursor:pointer}
+.faq p{margin:8px 0 0;color:var(--mute)}
+.cta{background:var(--pine);color:var(--onpine);border-radius:26px;padding:48px 28px;text-align:center;margin:30px 0 60px}
+.cta h2{margin:0 auto 20px;color:var(--onpine)}
+.cta .btn{background:var(--onpine);color:var(--pine)}
+footer{padding:0 0 40px;color:var(--mute);font-size:14px;text-align:center}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:20px}.feat,.steps{grid-template-columns:1fr}.phone{transform:none}.big{font-size:72px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><span class="logo">Stash</span><a class="btn" href="app.html">Open Stash</a></header>
+
+<div class="hero">
+<div>
+<h1>Know what you can spend today.</h1>
+<p>Stash turns your income, bills, and savings goal into one daily number. Spend freely up to it, and your goal takes care of itself.</p>
+<div class="ctas"><a class="btn" href="app.html">Start saving</a><a class="btn ghost" href="#how">See how it works</a></div>
+</div>
+<div class="phone" aria-label="Example of the Stash home screen">
+<small>Safe to spend today</small>
+<div class="big">$42</div>
+<small>$61 a day for the next 24 days</small>
+<div class="bar"></div>
+<div class="rows"><div><span>Emergency fund</span><span>$1,200 / $5,000</span></div><div><span>No-spend streak</span><span>3 days</span></div></div>
+</div>
+</div>
+
+<section>
+<h2>Built for people who find budgets exhausting</h2>
+<div class="feat">
+<div><h3>A daily number, not a spreadsheet</h3><p>See what’s left for today the moment you open the app.</p></div>
+<div><h3>Five-second expense logging</h3><p>Enter an amount, tap a category, done.</p></div>
+<div><h3>Goals with a finish date</h3><p>Stash shows when you’ll reach your target at your current pace.</p></div>
+<div><h3>Weekly insights</h3><p>Your top three spending categories and one idea to cut back.</p></div>
+<div><h3>Savings challenges</h3><p>No-spend days, round-ups, and the 52-week challenge, with streaks.</p></div>
+<div><h3>Subscription tracker</h3><p>See every recurring charge and flag the ones to cancel.</p></div>
+</div>
+</section>
+
+<section id="how">
+<h2>Set up in two minutes</h2>
+<div class="steps">
+<div><h3>Enter your numbers</h3><p>Add your monthly income, fixed bills, and what you want to save for.</p></div>
+<div><h3>Log what you spend</h3><p>Add expenses as they happen. Your daily number updates instantly.</p></div>
+<div><h3>Watch your goal grow</h3><p>Check your progress and finish date any time.</p></div>
+</div>
+</section>
+
+<section class="faq">
+<h2>Questions</h2>
+<details><summary>Is Stash free?</summary><p>Yes. Open it in your browser and start using it.</p></details>
+<details><summary>Where is my data stored?</summary><p>On your own device. Stash doesn’t ask for a bank login or an account.</p></details>
+<details><summary>Can I use it on my phone?</summary><p>Yes. Open it in your phone’s browser and choose Add to Home Screen to use it like an app.</p></details>
+</section>
+
+<div class="cta"><h2>Make today’s number your own</h2><a class="btn" href="app.html">Open Stash</a></div>
+<footer>© 2026 Stash. Made to help you save, not to make you feel guilty.</footer>
+</div>
+</body>
+</html>
